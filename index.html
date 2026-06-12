@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilemas Académicos - Simulación Ética Universitaria</title>
+    <!-- Google Fonts: Inter para lectura fluida, Outfit para estética moderna y universitaria -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor de Medios de Fondo (Campus Universitario / Gradientes modernos) -->
+    <div id="background-media-container">
+        <img id="bg-image" class="bg-media" alt="Fondo de escena">
+        <div class="bg-vignette"></div>
+    </div>
+
+    <!-- Canvas para partículas abstractas y sutiles flotando en el fondo -->
+    <canvas id="ambient-canvas"></canvas>
+
+    <!-- Pantalla de Inicio -->
+    <div class="intro-screen" id="intro-screen">
+        <div class="intro-content">
+            <h1 class="intro-title">EXPEDIENTE ÉTICO</h1>
+            <p class="intro-subtitle">DILEMAS REALISTAS DEL MUNDO ACADÉMICO</p>
+
+            <button class="btn-start" id="btn-start-game">INICIAR EVALUACIÓN</button>
+        </div>
+    </div>
+
+    <!-- Caja de texto narrativo central -->
+    <main class="narrative-container">
+        <div class="narrative-header">
+            <div class="scene-title-badge" id="scene-title">Dilema 1</div>
+            <div style="display: flex; gap: 8px;">
+                <button id="text-toggle-btn" class="tts-toggle-btn" title="Mostrar/Ocultar texto narrativo">👁️ Mostrar Texto</button>
+                <button id="tts-play-btn" class="tts-toggle-btn" title="Leer texto en voz alta">▶ Leer Voz</button>
+                <button id="tts-toggle-btn" class="tts-toggle-btn" title="Activar/Desactivar lectura automática">🔊 Auto-lectura</button>
+            </div>
+        </div>
+        <p id="narrative-text">Inicializando expediente académico...</p>
+        <div class="skip-typing-hint" id="skip-typing-hint">Presiona cualquier tecla para omitir la animación.</div>
+    </main>
+
+    <!-- Caja de decisiones inferior -->
+    <section class="choices-section">
+        <div class="choices-container" id="choices-container">
+            <!-- Opciones cargadas dinámicamente -->
+        </div>
+    </section>
+
+    <!-- Botón discreto para activar el panel del presentador -->
+    <button class="presenter-toggle-btn" id="presenter-toggle" title="Abrir Panel del Presentador">
+        ⚙️ Control Docente
+    </button>
+
+    <!-- Panel del Presentador (Control manual del juego) -->
+    <div class="presenter-panel" id="presenter-panel">
+        <div class="panel-header">
+            <h3>Consola del Docente</h3>
+            <button class="close-panel-btn" id="close-presenter">&times;</button>
+        </div>
+        <div class="panel-body">
+            <div class="control-section">
+                <h4>Saltar a Dilema:</h4>
+                <select id="presenter-scene-select">
+                    <!-- Escenas añadidas dinámicamente -->
+                </select>
+                <button class="btn-primary" id="btn-jump-scene">Saltar a Escena</button>
+            </div>
+
+            <div class="control-section panel-actions">
+                <button class="btn-danger" id="btn-reset-game">Reiniciar Simulación</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

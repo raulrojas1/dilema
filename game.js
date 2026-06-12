@@ -476,7 +476,7 @@ function speakText(text, force = false) {
 
     const ttsPlayBtn = document.getElementById('tts-play-btn');
     if (ttsPlayBtn) {
-        ttsPlayBtn.textContent = "â�¹ Detener";
+        ttsPlayBtn.textContent = "Detener";
         ttsPlayBtn.classList.add('active');
     }
 
